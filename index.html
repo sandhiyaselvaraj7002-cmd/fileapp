@@ -1,0 +1,30 @@
+<body>
+
+    <div class="header">
+        <img src="logo.png" alt="Logo" class="logo">
+        <h1 id="app-title">Spiritual Vault</h1>
+    </div>
+
+    <div class="verse-card">
+        <h2 id="daily-verse">"Be still, and know that I am God."</h2>
+        <p id="verse-ref">— Psalm 46:10</p>
+    </div>
+
+    <div class="vault-container">
+        <div id="action-bar" class="controls">
+            <button id="back-btn" onclick="showFolderList()" style="display:none;">← Back</button>
+            <button onclick="addFolder()">+ New Folder</button>
+            <button onclick="document.getElementById('fileInput').click()">+ Add Media</button>
+            <input type="file" id="fileInput" hidden multiple onchange="uploadFiles(this.files)">
+        </div>
+
+        <div id="folder-list-view"></div>
+
+        <div id="file-detail-view" style="display:none;">
+            <h3 id="current-folder-title" style="color:var(--primary);"></h3>
+            <div id="file-grid" class="file-grid"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>

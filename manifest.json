@@ -1,0 +1,15 @@
+{
+  "name": "Spiritual Vault",
+  "short_name": "Vault",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#fdfaf5",
+  "theme_color": "#8e735b",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
